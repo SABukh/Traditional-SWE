@@ -14,7 +14,7 @@ public class CalculatorApplication {
 
         System.out.println("===== JAVA CALCULATOR =====");
         
-        while (running);{
+        while (running) {
 
         System.out.print("Enter first number: ");
         int a = scanner.nextInt();
@@ -29,7 +29,7 @@ public class CalculatorApplication {
         System.out.println("2. Subtraction");
         System.out.println("3. Multiplication");
         System.out.println("4. Division");
-        System.out.println("5, Exit");
+        System.out.println("5. Exit");
 
         System.out.print("Enter your choice: ");
         int choice = scanner.nextInt();
